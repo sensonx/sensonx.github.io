@@ -533,6 +533,14 @@ a:active .basad-text {
     color: #555;
 }
 
+.poem-rights--letter {
+    text-align: right;
+}
+
+.poem-rights--letter .poem-rights-text {
+    font-size: 11px;
+}
+
 /* Mail / correspondence page body box */
 .letter-box {
     padding: 1em 1.4em;
