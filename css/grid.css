@@ -526,6 +526,13 @@ a:active .basad-text {
     color: #333;
 }
 
+.poem-rights {
+    margin-top: 14px;
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+}
+
 /* Mail / correspondence page body box */
 .letter-box {
     padding: 1em 1.4em;
@@ -645,11 +652,6 @@ a:active .basad-text {
 /* Purple intro blocks (cv, rangor) were Tahoma via a legacy inline face; kept here so the DB text carries no font face */
 .txt_intro font[color="800080"] {
     font-family: Tahoma, Verdana;
-}
-
-/* Poem body: prevent casual drag-copy */
-.txt_body, .review-entry, .letter-box {
-    user-select: none;
 }
 
 /* Poem <pre> blocks: Tahoma text; line-height and tab width match the previous monospace-strut rendering (21px RU/EN, 20px HE; tab = 8 monospace columns) */
@@ -1013,6 +1015,4 @@ a:active .basad-text {
     .grid-content-main,
     .grid-content-footer,
     .grid-sidebar-copyright { display: block; width: auto; }
-    /* restore text selection so readers can copy into a document */
-    .txt_body, .review-entry, .letter-box { user-select: text !important; }
 }
